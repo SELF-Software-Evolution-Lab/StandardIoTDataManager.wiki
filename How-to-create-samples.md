@@ -32,10 +32,10 @@ sampling_id | string | Sampling id [(See number 1 in sampling definition)](#samp
 date_time | :construction: | Used to find samples that were measure between a period of time
 timestamp | :construction:| Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples
 sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)
-measure_variable* | string |
-variable_value* | |
+measure_variable* | string |:construction:
+variable_value* | :construction:|
 
-Columns `[measure_variable , variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
+Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
 
 # Via REST
 ## Get an authentication token

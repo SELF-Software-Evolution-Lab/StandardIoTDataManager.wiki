@@ -23,10 +23,13 @@ The response will return an **id_token** that will allow the subsequent calls to
 [[images/rest_authenticate_rs.png]]
 
 # Calling a service with the Authorization Token
-Any service that requires authentication, needs to contains the **authorization** HTTP header
+Any service that requires authentication, needs to contains the **authorization** HTTP header. The value must start with the word _Bearer_
 
 [[images/rest_call_api_authenticated.png]]
 
 ```
     authorization: Bearer <id_token>
+```
+```
+    authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiYXV0aCI6IlJPTEVfVVNFUiIsImV4cCI6MTU1Nzg4Njk0OX0.-t5sG5NWI8FybTm9rcNigqW9B3Z2FyggJOZdwIpZyNdNqS-pAI-k51GsA6rZ0ZHU0xQjSZS93-D26XQAl3ttQQ
 ```

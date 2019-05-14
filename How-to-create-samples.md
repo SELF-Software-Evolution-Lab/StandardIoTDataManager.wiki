@@ -25,8 +25,9 @@ Represents an snapshot of a sensor from a system on an specific moment in time. 
 [[images/browser_upload_samples.png]]
 ## File Layout
 The Samples File is a CSV file delimited by comma `,`. Each record in the file has a fixed set of columns and a dynamic part according to the Sampling's configuration which the samples are linked to.
+
 Field | Format | Description
------------ | ------------- |
+----------- | ------------- | -------------
 sampling_id | string |
 date_time | | Used to find samples that were measure between a period of time
 timestamp | | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples

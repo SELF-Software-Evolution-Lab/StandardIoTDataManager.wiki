@@ -35,7 +35,7 @@ sensor_id | string | sensor's id in the respective sampling definition [(See num
 measure_variable* | string |:construction:
 variable_value* | :construction:|
 
-* Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
+*Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
 
 # Via REST
 ## Get an authentication token

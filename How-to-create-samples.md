@@ -17,6 +17,9 @@ Describes a broad set of aspects that the system can be used to make observation
 ### Sampling
 Represents the action of take samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using an specific layout of sensors.
 
+### Sample
+Represents an snapshot of a sensor from a system on an specific moment in time. This snapshot is a measure of the sensor's values. 
+
 # Via File
 [[images/browser_upload_samples.png]]
 ## File Layout

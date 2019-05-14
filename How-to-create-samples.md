@@ -6,17 +6,18 @@ You would need to configure the upper levels in order to create samples. The fol
 
 [[images/browser_entities_config.png]]
 ### Organization
-Is the highest level in the hierarchy that groups all the information parametrized and loaded in the repository by a group of people. Example: UniAndes Mechanical Engineering Research Group 
+Is the highest level in the hierarchy that groups all the information parametrized and loaded in the repository by a group of people. _Example:_ UniAndes Mechanical Engineering Research Group 
 
 ### Target System
-An specific system that can be measure and operates under an specific set of conditions. Example: a production line, a motor
+An specific system that can be measure and operates under an specific set of conditions. _Example:_ a production line, a motor
 
 ### Experiment
-Describes a broad set of aspects that the system can be used to make observations from. Example: bearing failures
+Describes a broad set of aspects that the system can be used to make observations from. _Example:_ bearing failures
 
 ### Sampling
 Represents the action of take samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using an specific layout of sensors.
 
+[[images/browser_sampling.png]]
 ### Sample
 Represents an snapshot of a sensor from a system on an specific moment in time. This snapshot is a measure of the sensor's values. 
 
@@ -24,7 +25,14 @@ Represents an snapshot of a sensor from a system on an specific moment in time. 
 [[images/browser_upload_samples.png]]
 ## File Layout
 The Samples File is a CSV file delimited by comma `,`. Each record in the file has a fixed set of columns and a dynamic part according to the Sampling's configuration which the samples are linked to.
-
+Field | Format | Description
+----------- | ------------- |
+sampling_id | string |
+date_time | | Used to find samples that were measure between a period of time
+timestamp | | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples
+sensor_id | string | sensor's id in the respective sampling definition
+measure_variable | |
+variable_value | |
 
 
 # Via REST

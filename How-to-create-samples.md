@@ -1,8 +1,8 @@
 # Preconditions
 ## Configure the experiment context
-Samples are the lowest entities in the hierchy level of the experiment context, they require multiple entities to exists on the Repository before be able to be create them.
+Samples are the lowest entities in the hierchy level of the experiment context, they require multiple entities to exists on the Repository before being able to create them.
 
-You would need to configue the upper levels in order to create samples. The following image shows the hierarchy level:
+You would need to configure the upper levels in order to create samples. The following image shows the hierarchy level:
 
 [[images/browser_entities_config.png]]
 

@@ -32,9 +32,10 @@ sampling_id | string |
 date_time | | Used to find samples that were measure between a period of time
 timestamp | | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples
 sensor_id | string | sensor's id in the respective sampling definition
-measure_variable | |
-variable_value | |
+measure_variable* | string |
+variable_value* | |
 
+Columns `[measure_variable , variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
 
 # Via REST
 ## Get an authentication token

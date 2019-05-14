@@ -1,10 +1,21 @@
 # Preconditions
 ## Configure the experiment context
-Samples are the lowest entities in the hierchy level of the experiment context, they require multiple entities to exists on the Repository before being able to create them.
+Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exists on the Repository before being able to create them.
 
 You would need to configure the upper levels in order to create samples. The following image shows the hierarchy level:
 
 [[images/browser_entities_config.png]]
+### Organization
+Is the highest level in the hierarchy that groups all the  
+
+### Target System
+An specific system that can be measure and operate under an specific set of conditions. Example: a production line, a motor
+
+### Experiment
+Describes a broad set of aspects that the system can be used to make observations from. Example: bearing failures
+
+### Sampling
+Represents the action of take samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using an specific layout of sensors.
 
 # Via File
 # Via REST

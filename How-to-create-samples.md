@@ -28,7 +28,7 @@ The Samples File is a CSV file delimited by comma `,`. Each record in the file h
 
 Field | Format | Description
 ----------- | ------------- | -------------
-sampling_id | string |
+sampling_id | string | Sampling id [(See number 1 in sampling definition)](#sampling)
 date_time | | Used to find samples that were measure between a period of time
 timestamp | | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples
 sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)

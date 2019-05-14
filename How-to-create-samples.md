@@ -18,7 +18,7 @@ Describes a broad set of aspects that the system can be used to make observation
 Represents the action of take samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using an specific layout of sensors.
 
 # Via File
-[[images/browser_entities_config.png]]
+[[images/browser_upload_samples.png]]
 ## File Layout
 The Samples File is a CSV file delimited by comma
 # Via REST

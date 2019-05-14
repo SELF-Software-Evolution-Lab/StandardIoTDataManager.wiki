@@ -6,10 +6,10 @@ You would need to configure the upper levels in order to create samples. The fol
 
 [[images/browser_entities_config.png]]
 ### Organization
-Is the highest level in the hierarchy that groups all the  
+Is the highest level in the hierarchy that groups all the information parametrized and loaded in the repository by a group of people. Example: UniAndes Mechanical Engineering Research Group 
 
 ### Target System
-An specific system that can be measure and operate under an specific set of conditions. Example: a production line, a motor
+An specific system that can be measure and operates under an specific set of conditions. Example: a production line, a motor
 
 ### Experiment
 Describes a broad set of aspects that the system can be used to make observations from. Example: bearing failures

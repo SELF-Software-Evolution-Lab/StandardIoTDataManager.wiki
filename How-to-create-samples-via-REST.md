@@ -15,9 +15,9 @@ This **POST** request includes a body with the credentials in a JSON object for 
 
 ***
 
-
+The response will return an **id_token** that will allow the subsequent calls to the services to be authorized
 [[images/rest_authenticate_rs.png]]
 
+# Calling a service with the Authorization Token
+Any service that requires authentication, needs to contains the **Authorization** HTTP header
 [[images/rest_call_api_authenticated.png]]
-
-# Call service

@@ -20,7 +20,10 @@ Represents the action of take samples from the Target System under and specific 
 # Via File
 [[images/browser_upload_samples.png]]
 ## File Layout
-The Samples File is a CSV file delimited by comma `,`
+The Samples File is a CSV file delimited by comma `,`. Each record in the file has a fixed set of columns and a dynamic part according to the Sampling's configuration which the samples are linked to.
+
+
+
 # Via REST
 ## Get an authentication token
 To be able to call any REST service you need to have an authentication token. This token will allow you to call any service as if you were interacting with the application via web browser.

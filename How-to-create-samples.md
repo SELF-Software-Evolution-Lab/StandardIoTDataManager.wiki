@@ -45,7 +45,7 @@ To be able to call any REST service you need to have an authentication token. Th
 
 ***
 
-When an user is authenticated in the login screen, a request is send to the authentication endpoint
+When a user is authenticated in the login screen, a request is sent to the authentication endpoint
 
 `http://<APP_CONTEXT>/api/authenticate`
 

@@ -28,8 +28,8 @@ The Samples File is a CSV file delimited by comma `,`. Each record in the file h
 
 Field | Format | Description
 ----------- | ------------- | -------------
-sampling_id | string | Sampling id [(See number 1 in sampling definition)](#sampling)
-date_time | :construction: | Used to find samples that were measure between a period of time
+sampling_id | string | Sampling id [(See number 1 in sampling definition)](#sampling)<br> **Example:** 5cda0162e8965c3573158e52
+date_time | date<br>yyyy-MM-dd'T'HH:mm:ss.SSS | Used to find samples that were measure between a period of time<br> **Example:** 2019-04-02T11:06:02.324
 timestamp | :construction:| Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples
 sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)
 measure_variable* | string |:construction:

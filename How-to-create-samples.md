@@ -67,12 +67,12 @@ This **POST** request includes a body with the credentials in a JSON object for 
 
 The response will return an **id_token** that will allow the subsequent calls to the services to be authorized
 
-<img src="images/rest_authenticate_rs.png" width="40%" height="40%">
+<img src="images/rest_authenticate_rs.png" width="60%" height="60%">
 
 ## Calling a service with the Authorization Token
 Any service that requires authentication, needs to contains the **authorization** HTTP header. The value must start with the word _Bearer_
 
-<img src="images/rest_call_api_authenticated.png" width="40%" height="40%">
+<img src="images/rest_call_api_authenticated.png" width="60%" height="60%">
 
 ```
     authorization: Bearer <id_token>

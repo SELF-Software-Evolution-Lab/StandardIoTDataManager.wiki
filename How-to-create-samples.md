@@ -24,7 +24,8 @@ Represents the action of take samples from the Target System under and specific 
 Represents an snapshot of a sensor from a system on an specific moment in time. This snapshot is a measure of the sensor's values. 
 
 # Via File
-[[images/browser_upload_samples.png]]
+<img src="images/browser_upload_samples.png" width="30%" height="30%">
+
 ## File Layout
 The Samples File is a CSV file delimited by comma `,`. Each record in the file has a fixed set of columns and a dynamic part according to the Sampling's configuration which the samples are linked to.
 

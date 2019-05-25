@@ -4,7 +4,7 @@ Samples are the lowest entities in the hierarchy level of the experiment context
 
 You would need to configure the upper levels in order to create samples. The following image shows the hierarchy level:
 
-<img src="images/browser_entities_config.png" width="25%" height="25%">
+<img src="images/browser_entities_config.png" width="30%" height="30%">
 
 ### Organization
 Is the highest level in the hierarchy that groups all the information parametrized and loaded in the repository by a group of people. _Example:_ UniAndes Mechanical Engineering Research Group 
@@ -18,7 +18,8 @@ Describes a broad set of aspects that the system can be used to make observation
 ### Sampling
 Represents the action of take samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using an specific layout of sensors.
 
-[[images/browser_sampling.png]]
+<img src="images/browser_sampling.png" width="40%" height="40%">
+
 ### Sample
 Represents an snapshot of a sensor from a system on an specific moment in time. This snapshot is a measure of the sensor's values. 
 

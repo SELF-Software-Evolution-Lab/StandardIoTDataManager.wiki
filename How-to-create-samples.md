@@ -4,7 +4,7 @@ Samples are the lowest entities in the hierarchy level of the experiment context
 
 You would need to configure the upper levels in order to create samples. The following image shows the hierarchy level:
 
-[[images/browser_entities_config.png]=250x]
+[[images/browser_entities_config.png]]
 ### Organization
 Is the highest level in the hierarchy that groups all the information parametrized and loaded in the repository by a group of people. _Example:_ UniAndes Mechanical Engineering Research Group 
 

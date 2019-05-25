@@ -30,10 +30,10 @@ Field | Format | Description
 ----------- | ------------- | -------------
 sampling_id | string | Sampling id [(See number 1 in sampling definition)](#sampling)<br> **Example:** 5cda0162e8965c3573158e52
 date_time | date | Used to find samples that were measure between a period of time<br>**Format:** yyyy-MM-dd'T'HH:mm:ss.SSS<br> **Example:** 2019-04-02T11:06:02.324
-timestamp | decimal | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples<br>**Format:** EpochSeconds.NanoSeconds(9)<br> **Example:** 1554203162.324520800
-sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)
-measure_variable* | string |:construction:
-variable_value* | :construction:|
+timestamp | decimal | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples<br>**Format:** EpochSeconds.NanoSeconds(9)<br>**Example:** 1554203162.324520800
+sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)<br>**Example:** accelerometer_1
+measure_variable* | string | Name of a variable scanned by the Sensor<br>**Example:** acceleration_x
+variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.000160
 
 *Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
 

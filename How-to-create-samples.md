@@ -36,6 +36,8 @@ measure_variable* | string | Name of a variable scanned by the Sensor<br>**Examp
 variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.000160
 
 *Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
+## File Example
+[Here](files/samples-example.csv)
 
 # Via REST
 ## Get an authentication token

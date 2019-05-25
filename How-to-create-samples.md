@@ -37,7 +37,7 @@ variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.00
 
 *Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
 ## File Example
-[Here](files/samples-example.csv)
+[Here](files/samples-example.csv) you can download an example CSV with two variables (_acceleration_x_, _acceleration_y_) and its values for a sensor (_accelerometer_1_)
 
 # Via REST
 ## Get an authentication token

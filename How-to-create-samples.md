@@ -40,7 +40,7 @@ variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.00
 [Here you can download](files/samples-example.csv) an example CSV with two variables (_acceleration_x_, _acceleration_y_) and its values for a sensor (_accelerometer_1_)
 
 # Via REST
-The following instructions are a graphical way to explain what REST services needs to be call to be able to create samples, this is not the suggested way to automate a process to send samples continuously. For that case it is suggested that application that will call the create samples services should also acquire the authentication token
+The following instructions are a graphical way to explain what REST services needs to be call to be able to create samples, this is not the suggested way to automate a process to send samples continuously. For that case it is suggested that the application that will call the create samples service should also acquire the authentication token
 
 ## Get an authentication token
 To be able to call any REST service you need to have an authentication token. This token will allow you to call any service as if you were interacting with the application via web browser.

@@ -87,6 +87,18 @@ Example
 ```
 URL: http://<APP_CONTEXT>/api/samples
 Method: POST
+Body: {
+  "samplingId": "string",
+  "sensorInternalId": "string",
+  "dateTime": "yyyy-MM-dd'T'HH:mm:ss.SSS",
+  "measurements": {
+    "var":0.00
+  },
+  "ts": {
+    "epochSeconds": 0, 
+    "nanos": 0
+  }
+}
 ```
 <img src="images/rest_sample_rq.png" width="60%" height="60%">
 

@@ -70,7 +70,7 @@ The response will return an **id_token** that will allow the subsequent calls to
 <img src="images/rest_authenticate_rs.png" width="60%" height="60%">
 
 ## Calling a service with the Authorization Token
-Any service that requires authentication, needs to contains the **authorization** HTTP header. The value must start with the word _Bearer_
+Any service that requires authentication, needs to contains the **authorization** HTTP header. The value must start with the word _Bearer_. This is an example you dont need to call the account endpoint to create samples
 
 <img src="images/rest_call_api_authenticated.png" width="60%" height="60%">
 
@@ -83,4 +83,22 @@ Example
 ```
 
 ## Calling the create sample service
-:construction:
+
+`http://<APP_CONTEXT>/api/samples`
+
+Example
+```
+{
+  "samplingId": "5ce611b86334053ef0947233",
+  "sensorInternalId": "accelerometer_1",
+  "dateTime": "2019-05-25T23:58:06.470Z",  
+  "ts": {
+    "epochSeconds": 1558812004,
+    "nanos": 463000000
+  },
+  "measurements": {
+    "acceleration_x":0.154894,
+    "acceleration_y":0.074463
+  }
+}
+```

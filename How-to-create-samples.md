@@ -54,14 +54,13 @@ To be able to call any REST service you need to have an authentication token. Th
 
 When a user is authenticated in the login screen, a request is sent to the authentication endpoint
 
-`http://<APP_CONTEXT>/api/authenticate`
-
-<img src="images/rest_authenticate_rq.png" width="40%" height="40%">
-
-This **POST** request includes a body with the credentials in a JSON object for the user to authenticate
 ```javascript
-    {"username":"<LOGIN>","password":"<PASSWORD>"}
+URL: http://<APP_CONTEXT>/api/authenticate
+Method: POST
+Body: {"username":"<LOGIN>","password":"<PASSWORD>"}
 ```
+This **POST** request includes a body with the credentials in a JSON object for the user to authenticate
+<img src="images/rest_authenticate_rq.png" width="40%" height="40%">
 
 ***
 

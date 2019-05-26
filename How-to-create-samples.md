@@ -84,7 +84,11 @@ Example
 
 ## Calling the create sample service
 
-`http://<APP_CONTEXT>/api/samples`
+```
+URL: http://<APP_CONTEXT>/api/samples
+Method: POST
+```
+<img src="images/rest_sample_rq.png" width="60%" height="60%">
 
 Example
 ```

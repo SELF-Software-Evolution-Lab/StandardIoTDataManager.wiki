@@ -60,6 +60,7 @@ Method: POST
 Body: {"username":"<LOGIN>","password":"<PASSWORD>"}
 ```
 This **POST** request includes a body with the credentials in a JSON object for the user to authenticate
+
 <img src="images/rest_authenticate_rq.png" width="40%" height="40%">
 
 ***

@@ -83,6 +83,7 @@ Example
 ```
 
 ## Calling the create sample service
+Finally, this is the service to create samples linked to a sampling configuration, to create a sample you need the **samplingId** and **sensorInternalId** (or sensor_id) which scanned the measurement to store in the system.
 
 ```
 URL: http://<APP_CONTEXT>/api/samples

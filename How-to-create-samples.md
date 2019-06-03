@@ -55,7 +55,7 @@ To be able to call any REST service you need to have an authentication token. Th
 When a user is authenticated in the login screen, a request is sent to the authentication endpoint
 
 ```javascript
-URL: http://<APP_CONTEXT>/api/authenticate
+URL: http://172.24.100.109/api/authenticate
 Method: POST
 Body: {"username":"<LOGIN>","password":"<PASSWORD>"}
 ```
@@ -86,7 +86,7 @@ Example
 Finally, this is the service to create samples linked to a sampling configuration, to create a sample you need the **samplingId** and **sensorInternalId** (or sensor_id) which scanned the measurement to store in the system.
 
 ```
-URL: http://<APP_CONTEXT>/api/samples
+URL: http://172.24.100.109/api/samples
 Method: POST
 Body: {
   "samplingId": "string",

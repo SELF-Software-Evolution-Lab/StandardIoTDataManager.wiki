@@ -6,7 +6,10 @@ To be able to connect to the application either through the gui or the api rest 
 Proxy parameters:
 * Address:  http://connect.virtual.uniandes.edu.co
 * Port: 22
+Setup in Windows 10:
 
+
+Setup in Linux: https://medium.com/@krish.raghuram/setting-up-proxy-in-ubuntu-95058da0b2d4
 
 ## Configure the experiment context
 Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exists on the Repository before being able to create them.

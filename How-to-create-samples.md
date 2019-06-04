@@ -8,6 +8,7 @@ Proxy parameters:
 * Port: 22
 Setup in Windows 10:
 
+<img src="images/Proxy-w10-en.gif" width="60%" height="60%">
 
 Setup in Linux: https://medium.com/@krish.raghuram/setting-up-proxy-in-ubuntu-95058da0b2d4
 

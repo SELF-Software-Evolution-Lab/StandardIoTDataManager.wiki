@@ -1,4 +1,13 @@
 # Preconditions
+
+## Configure proxy to connect to app
+To be able to connect to the application either through the gui or the api rest it is necessary to do it through to proxy.
+
+Proxy parameters:
+* Address:  http://connect.virtual.uniandes.edu.co
+* Port: 22
+
+
 ## Configure the experiment context
 Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exists on the Repository before being able to create them.
 

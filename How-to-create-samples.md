@@ -60,7 +60,14 @@ variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.00
 The following instructions are a graphical way to explain what REST services needs to be call to be able to create samples, this is not the suggested way to automate a process to send samples continuously. For that case it is suggested that the application that will call the create samples service should also acquire the authentication token
 
 ## Get an authentication token
-To be able to call any REST service you need to have an authentication token. This token will allow you to call any service as if you were interacting with the application via web browser. This screenshots shows the Developer Tools from Firefox web browser (Press F12 to display them)
+To be able to call any REST service you need to have an authentication token. This token will allow you to call any service as if you were interacting with the application via web browser. 
+
+To get an authentication token, you need to type the following url in your browser:
+http://172.24.100.107:8080/
+
+Click on the login option and type the credentials provided by the administrators of the system.
+
+This screenshots shows the Developer Tools from Firefox web browser (Press F12 to display them)
 
 <img src="images/browser_authenticate.png" width="40%" height="40%">
 

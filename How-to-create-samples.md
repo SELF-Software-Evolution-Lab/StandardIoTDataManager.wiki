@@ -65,15 +65,15 @@ To be able to call any REST service you need to have an authentication token. Th
 To get an authentication token, you need to type the following url in your browser:
 http://172.24.100.107:8080/
 
-Click on the login option and type the credentials provided by the administrators of the system.
-
-This screenshots shows the Developer Tools from Firefox web browser (Press F12 to display them)
+Once you are in the landing page of XRepo, please display the Firefox Web Developer Tools by pressing F12. Go to the Network tab as shown in the next screenshot.
 
 <img src="images/browser_authenticate.png" width="40%" height="40%">
 
 ***
 
-When a user is authenticated in the login screen, a request is sent to the authentication endpoint
+Click on the login option and type the credentials provided by the administrators of the system.
+
+When you press the login button, a POST request is sent to the system authentication endpoint with the following parameters:
 
 ```javascript
 URL: http://172.24.100.109/api/authenticate

@@ -1,6 +1,3 @@
-# Azure Portal
-Xrepo is hosted on Azure cloud, using VMs to provide Hadoop HDFS and MongoDB services. the app is hosted on APP Services through Docker Compose Image.
-
 # MongoDB configuration
 Xrepo uses MongoDB to store its model data. the database is running on a VM Standard D2 v2 using Ubuntu 18.04.4 LTS. the application is tested running on MongoDB 4.2. and was installed following the official documentation instructions found on [MongoDB installation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) using all the defaults configurations.
 You can check if the service is running with the following command:

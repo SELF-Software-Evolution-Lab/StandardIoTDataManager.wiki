@@ -62,4 +62,7 @@ File yarn-site.xml
 ```
 After the configuration is completed you can format the DFS and start using Hadoop
 
-
+## Hadoop service
+This is not documented by hadoop, and hadoop dores not provide a direct way to start hadoop with the server, instead we using systemd to automate the hadoop cluster initialization. this requires the correct configuration of environment variables at startup as discussed previously.
+The cluster startup script is located at `/home/hadoop/hadoop-service.sh`. Do not delete this script. what it does is fundamentally start and stop the dfs and yarn services.
+This script is then associated to a systemd service called HDFS, and can be started and stopped using the usual systend commands like `sudo systemctl start HDFS` or `sudo systemctl enable HDFS.service`. the service must be enabled so it starts with the server.

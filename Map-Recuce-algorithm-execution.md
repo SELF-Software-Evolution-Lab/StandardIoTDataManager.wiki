@@ -22,3 +22,4 @@ Inside xrepo this is placed on `/src/main/java/co/edu/uniandes/xrepo/service/rep
 ## HDFS server configuration.
 we use the following location on the server `/home/hadoop/xrepo` to store all Map reduce algorithms related to xrepo. on the `/home/hadoop/xrepo/algorithms` folder we generate a folder and name it by the algorithm id from mongoDB and place inside the related executable files.
 on this folder you also find the RunMRAlgorithm.sh, this script maps the input from xrepo to a streaming command that ultimately will execute map reduce.
+

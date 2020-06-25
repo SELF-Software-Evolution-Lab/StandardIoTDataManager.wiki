@@ -6,8 +6,10 @@ The server has python 2 and python 3 runtimes installed, you can choose between 
 #!/usr/bin/env python3.6
 ```
 will use the python3.6 runtime.
-## virtual environments
-Python venv is also configured, to ease the management of packages. you can create the desired environment and then run scripts against them by also declaring the venv you want to use on the header of the script, as follows:
+## Package Management
+Xrepo does not provide any functionality to manage packages, this must be done by the administrator directly on the Hadoop server.
+### Virtual environments
+Python venv is configured on the server, to ease the management of packages. you can create the desired environment and then run scripts against them by also declaring the venv you want to use on the header of the script, as follows:
 ```
 #!/home/hadoop/xrepo/DateFilter/xr-filter-env/bin/python3
 ```

@@ -10,6 +10,7 @@ Xrepo can execute Map Reduce algorithms written in Python, the user can write th
 echo "foo foo quux labs foo bar quux" | ./mapper.py | .reducer.py
 ```
 * Python files on the server must have execute permissions. the script that create the Python files is already configured to set this permissions, nonetheless this is something to check if the execution is failing. 
+
 Xrepo is configured to run the algorithm for every file associated to the sampling associated to the laboratory and generate a result file for each input. for better performance consider using large files instead of many little ones.
 
 ## task execution.

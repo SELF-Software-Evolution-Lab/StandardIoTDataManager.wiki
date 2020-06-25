@@ -16,6 +16,7 @@ Xrepo is configured to run the algorithm for every file associated to the sampli
 ## task execution.
 The execution of the algorithm task is similar to the search functionality, but here we add the previous step of creating and placing in the HDFS server the .py executable files when the algorithm is created or updated, as shown in the following figure:
 [[images/algoFlow.png]]
+
 After the files are placed on the Hadoop server, the user can execute the Map reduce task.
 Inside xrepo this is placed on `/src/main/java/co/edu/uniandes/xrepo/service/reports/HdfsRunMRAlgorithmTaskProcessorService.java` as a processor that is called by the batch task monitor. The local sh script is located on `/src/main/resources/mapreduce-files/RunMRAlgoritm.sh`.
 ## HDFS server configuration.

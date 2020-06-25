@@ -12,4 +12,6 @@ echo "foo foo quux labs foo bar quux" | ./mapper.py | .reducer.py
 Xrepo is configured to run the algorithm for every file associated to the sampling associated to the laboratory and generate a result file for each input. for better performance consider using large files instead of many little ones.
 
 ## execution task
-The execution of the algorithm task is similar to the search functionality, but here we add the previous step of creating and placing in the HDFS server the .py executable files, as shown in the following figure:
+The execution of the algorithm task is similar to the search functionality, but here we add the previous step of creating and placing in the HDFS server the .py executable files when the algorithm is created or updated, as shown in the following figure:
+[[images/algoFlow.png]]
+After the files are placed on the Hadoop server, the user can execute the Map reduce task.

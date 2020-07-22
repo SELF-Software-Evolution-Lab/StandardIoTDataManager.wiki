@@ -3,7 +3,7 @@
 ## Acces to App
 To be able to connect to the application either through the gui or the api rest it is necessary to do it through to URL.
 
-<a href="http://xrepo.westus2.cloudapp.azure.com:8080" >http://xrepo.westus2.cloudapp.azure.com:8080</a>
+<a href="http://xrepo.westus2.cloudapp.azure.com:8080" target="_blank">http://xrepo.westus2.cloudapp.azure.com:8080</a>
 
 ## Configure the experiment context
 Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exist on the Repository before being able to create them.

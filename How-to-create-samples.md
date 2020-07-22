@@ -1,17 +1,9 @@
 # Preconditions
 
-## Configure proxy to connect to app
-To be able to connect to the application either through the gui or the api rest it is necessary to do it through to proxy.
+## Acces to App
+To be able to connect to the application either through the gui or the api rest it is necessary to do it through to URL.
 
-Proxy parameters:
-* Address:  http://connect.virtual.uniandes.edu.co
-* Port: 22
-
-Setup in Windows 10:
-
-[<img src="images/Proxy-w10-en.gif" width="60%" height="60%">](images/Proxy-w10-en.gif)
-
-Setup in Linux: https://medium.com/@krish.raghuram/setting-up-proxy-in-ubuntu-95058da0b2d4
+http://xrepo.westus2.cloudapp.azure.com:8080
 
 ## Configure the experiment context
 Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exist on the Repository before being able to create them.

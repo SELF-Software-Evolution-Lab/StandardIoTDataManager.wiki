@@ -3,7 +3,7 @@
 ## Acces to App
 To be able to connect to the application either through the gui or the api rest it is necessary to do it through to URL.
 
-[Here you can download](http://xrepo.westus2.cloudapp.azure.com:8080)
+[http://xrepo.westus2.cloudapp.azure.com:8080](http://xrepo.westus2.cloudapp.azure.com:8080)
 
 ## Configure the experiment context
 Samples are the lowest entities in the hierarchy level of the experiment context, they require multiple entities to exist on the Repository before being able to create them.

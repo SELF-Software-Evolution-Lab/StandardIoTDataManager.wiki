@@ -161,9 +161,9 @@ Reports by jmeter are below:
 
 No.	| Functionality	| 
 ----------- | ------------- |
-1 | <a href="files/test_results/htmlUploadFile/index.html" target="_blank" > Upload File Samples </a> |
-2 | <a href="files/test_results/htmlSearchAllFields/index.html" target="_blank" > Search All Fields </a> |
-3 | <a href="files/test_results/htmlSearchSomeFields/index.html" target="_blank" > Search Some Fields </a> |
+1 | <a href="files/test_results/htmlUploadFile.zip" target="_blank" > Upload File Samples </a> |
+2 | <a href="files/test_results/htmlSearchAllFields.zip" target="_blank" > Search All Fields </a> |
+3 | <a href="files/test_results/htmlSearchSomeFields.zip" target="_blank" > Search Some Fields </a> |
 
 ## CONCLUSIONS
 

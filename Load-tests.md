@@ -10,13 +10,9 @@ Load tests are automated with a test automation tool, using test scenarios, wher
 3. To Obtain the maximum capacity of concurrent users who can use the charge functionalities of sample’s files and samples’ search functionalities in a given time range.
 4. To Analyze obtained results from the automated technical validations.
 
-
-
-
-
 ## METHODOLOGY  
 
-<img src="images/LoadTestMethodology.png" width="60%" height="60%">
+<img src="images/LoadTestMethodology.png" >
 
 *1.	Selection of the test tool*
 
@@ -99,7 +95,7 @@ Sample file upload functionality consumes large amount of disk space due to simu
 
 b.	Search for dates with all fields
 
-<img src="images/LoadTestResponseOverTimeSearchAllFields.PNG" width="60%" height="60%">
+<img src="images/LoadTestResponseOverTimeSearchAllFields.PNG">
 
 Search functionality represents querying user-loaded sample files, which implies the use of bigdata functions and execution of search algorithms as greater be the number of files, greater be the server response time. The behavior of response times is expected during the execution of the scenario, since as more quantity of requests are received, takes longer the server to transmit a response
 
@@ -108,7 +104,7 @@ approximately 300MB minimum, given that HDFS and Map Reduce is designed to handl
 
 c.	Search for dates with some fields
 
-<img src="images/LoadTestResponseOverTimeSomeFields.PNG" width="60%" height="60%">
+<img src="images/LoadTestResponseOverTimeSomeFields.PNG" >
 
 In the case of filters on search functionality, the behavior obtained is as expected, As the number of requests sent to the server increases, response time increases too. Is recommended to use as many filters as possible that give you the improvement of obtaining data in each file stored by the user.
 
@@ -122,19 +118,19 @@ No.	| Server	| CPU % Used 	|Memory % Average  Used |Disk I/O % Average  Used|
 2	|xrmongoserver1.westus2.cloudapp.azure.com [MONGO]	|Average: 5.321% Max: 31.658% Min: 0%	|Average: 8.161% Max: 8.574% Min:7.423%	|Average: 0.072% Max: 14.44% Min: 0%|
 3.	|xrepo.westus2.cloudapp.azure.com:8080 [XREPO]	|Average: 60.508% Max: 100% Min: 0%	|Average: 31.340% Max: 35.574% Min: 16.561%	|Average: 0.150% Max: 86.97% Min: 0%|
 
-<img src="images/LoadTestHdfsServer.png" width="60%" height="60%">
+<img src="images/LoadTestHdfsServer.png" >
 
 HDFS server behavior has processing spikes that exceed 80% CPU, then processing normalizes after a period of time. RAM memory does not exceed 20% of utilization and the reads / writes to DISC (I / O) have different peaks of increase as the data of each request is processed with the search algorithms within XRepo, exceeding 80% at the highest peak.
 The behavior on “Illustration 5 - HDFS Server Performance” graph is due to the number of requests received in parallel during the test. As a new request arrives, the Map / Reduce execution starts on all the files uploaded by the user. The algorithm is executed and a final results file is generated from which the final URL is sent to the user, as greater is the number of files uploaded by the user, the longer the search algorithm runs.
 The high peaks obey the parallel execution of the algorithm, creating concurrent threads within the HDFS, until do not finish executing the algorithms. after that, the normalization of the execution is due to the lack of processing requests, that is to say, no more execution requests are received on the server
 
-<img src="images/LoadTestMongoServer.png" width="60%" height="60%">
+<img src="images/LoadTestMongoServer.png" >
 
 MONGO DB server behavior has processing spikes not exceeding 40% CPU usage, most of the time it is less than 10% utilization. RAM memory consumption does not exceed 10% of the total. Reads / writes to DISC (I / O) do not exceed 2% usage.
 Server does not exceed 40% in processing during the test, which can be established that it can process more load and greater number of requests than those received during the testing period, 
 In addition, the MONGO DB server does not represent a point of failure on the initially proposed big data architecture.
 
-<img src="images/LoadTestXRepoServer.png" width="60%" height="60%">
+<img src="images/LoadTestXRepoServer.png" >
 
 XREPO server behavior has processing spikes that reach 100% and are sustained over long periods of time. Then there is a peak that begins exceeding 90% and later remains between 80% and 90%, causing large consumption of resources on the server. RAM consumption rises during test execution, but does not exceed 40%.  The read / write to DISC (I / O) is recorded as a percentage of 86.97% in the first milliseconds, then drops to 0% throughout the test.
 

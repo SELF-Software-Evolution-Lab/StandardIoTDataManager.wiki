@@ -11,7 +11,7 @@ Samples are the lowest entities in the hierarchy level of the experiment context
 You would need to configure the upper levels in order to create samples. 
 The following image shows the information you need to create:
 
-<img src="images/browser_entities_config.png" width="30%" height="30%">
+<img src="images/browser_entities_config.png" >
 
 To this end, please access to the XRepo landing page by typing this url in your browser: http://xrepo.westus2.cloudapp.azure.com:8080
 Click on the login option and type the credentials provided by the administrators of the system.
@@ -30,7 +30,7 @@ Describes a broad set of aspects that the system can be used to make observation
 ### Sampling
 Represents the action of taking samples from the Target System under and specific set of conditions (operative conditions) during a period of time, using a specific layout of sensors.
 
-<img src="images/browser_sampling.png" width="40%" height="40%">
+<img src="images/browser_sampling.png" >
 
 ### Sample
 Represents a snapshot of a sensor from a system on a specific moment in time. This snapshot is a measure of the sensor's values. 
@@ -67,7 +67,7 @@ http://xrepo.westus2.cloudapp.azure.com:8080/
 
 Once you are in the landing page of XRepo, please open the Firefox Web Developer Tools by pressing F12. Go to the Network tab as shown in the next screenshot.
 
-<img src="images/browser_authenticate.png" width="40%" height="40%">
+<img src="images/browser_authenticate.png" >
 
 ***
 
@@ -82,19 +82,19 @@ Body: {"username":"<LOGIN>","password":"<PASSWORD>"}
 ```
 This **POST** request has in the body a JSON object that embedded the credentials for the user to be authenticated as shown in the following screenshot
 
-<img src="images/rest_authenticate_rq.png" width="40%" height="40%">
+<img src="images/rest_authenticate_rq.png" >
 
 ***
 
 Please go to the "Response" tab at the right side of the Firefox Web Developer Tools. You could see an **id_token** returned by the application as indicated by the red square in the next screenshot.
 Copy & paste this **id_token** in your notepad. The token will allow you to make subsequent calls to the web services 
 
-<img src="images/rest_authenticate_rs.png" width="60%" height="60%">
+<img src="images/rest_authenticate_rs.png">
 
 ## Calling a service with the Authorization Token
 Any service that requires authentication, needs to contains an **authorization** HTTP header. The value must start with the word _Bearer_. The next screenshot shows how to include the **authorization** header in a request. The example illustrates a GET request to the account endpoint, however, to create samples you need to refer to another endpoint as indicated in the next section.
 
-<img src="images/rest_call_api_authenticated.png" width="60%" height="60%">
+<img src="images/rest_call_api_authenticated.png" >
 
 ```
     authorization: Bearer <id_token>
@@ -129,7 +129,7 @@ Body: {
   }
 }
 ```
-<img src="images/rest_sample_rq.png" width="60%" height="60%">
+<img src="images/rest_sample_rq.png" >
 
 Example
 ```

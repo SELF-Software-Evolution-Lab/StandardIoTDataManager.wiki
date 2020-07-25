@@ -36,7 +36,7 @@ Represents the action of taking samples from the Target System under and specifi
 Represents a snapshot of a sensor from a system on a specific moment in time. This snapshot is a measure of the sensor's values. 
 
 # Via File
-<img src="images/browser_upload_samples.png" width="40%" height="40%">
+<img src="images/browser_upload_samples.png" >
 
 ## File Layout
 The Samples File is a CSV file delimited by comma `,`. Each record in the file has a fixed set of columns and a dynamic part according to the Sampling's configuration which the samples are linked to.
@@ -50,6 +50,9 @@ measure_variable* | string | Name of a variable scanned by the Sensor<br>**Examp
 variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.000160
 
 *Columns `[measure_variable, variable_value]` can be repeated by pairs in a record if the respective sensor can scan multiple variables at the same moment in time.
+
+For upload to sample file , the user can typing the sampling id into file, directly in the sampling field or can selected from the sampling list that it is top of field file.
+
 ## File Example
 [Here you can download](files/samples-example.csv) an example CSV with two variables (_acceleration_x_, _acceleration_y_) and its values for a sensor (_accelerometer_1_)
 

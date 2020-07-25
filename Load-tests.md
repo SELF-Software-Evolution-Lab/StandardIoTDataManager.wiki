@@ -14,27 +14,29 @@ Load tests are automated with a test automation tool, using test scenarios, wher
 
 <img src="images/LoadTestMethodology.png" >
 
-*1.	Selection of the test tool*
+**1.	Selection of the test tool**
 
 The JMeter 5.3 test tool is established keep in mind the following criteria:
 
-a. Flexibility for setting up test scenarios. 
-b. Documentation available by developer communities. 
-c. Use in a large number of software testing projects.
+	a. Flexibility for setting up test scenarios. 
+	b. Documentation available by developer communities. 
+	c. Use in a large number of software testing projects.
 
-*2.	Design of test scenarios*
+**2.	Design of test scenarios**
 
 The test scenarios focus on two critical functionalities of the XRepo platform:
-a.	Upload of samples files (Upload samples) – 500 concurrent users. 
-b.	Samples Search (Search samples) with all fields filtered – 200 concurrent users. 
-c.	Samples Search (Search samples) with some fields filtered – 300 concurrent users. 
+
+	a.	Upload of samples files (Upload samples) – 500 concurrent users. 
+	b.	Samples Search (Search samples) with all fields filtered – 200 concurrent users. 
+	c.	Samples Search (Search samples) with some fields filtered – 300 concurrent users. 
+	
 Based on the two critical features selected, is established the quantity of possible concurrent users with the support of platform end user, associated with the frequency of use of each functionality. 
 
-*3.	Test environment preparation*
+**3.	Test environment preparation**
 
 Test environment contains the servers where the application is hosted, and the remote equipment used to launch the tests in an automated way. Hardware specifications of the Azure cloud-hosted servers that hosted the XRepo platform are detailed below:
 
-a. Servers : The servers are in the azure cloud
+	a. Servers : The servers are in the azure cloud
 
 No.	| Server	| Region	| OS	| Type Service	| Type Machine	| CPU	| Memory	| Disk
 ----------- | ------------- | -------------| -------------| -------------| -------------| -------------| -------------| -------------|
@@ -42,17 +44,17 @@ No.	| Server	| Region	| OS	| Type Service	| Type Machine	| CPU	| Memory	| Disk
 2	| xrmongoserver1.westus2. cloudapp.azure.com	| West US 2	| Ubuntu 18.04 LTS	| Virtual Machine	| Standard D2 v2 	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk] 128 GiB Standard SSD [Data disks]|
 3	| xrepoapp.azurewebsites. net	| Central US	| Ubuntu 18.04 LTS	| App Services	| Standard D2 v2	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk]|
 
-b. PC desktop : PC for the tests run
+	b. PC desktop : PC for the tests run
 
 No.	| Description |OS	|CPU	|Memory	|Disco	| Speed Network
 ----------- | ------------- | -------------| -------------| -------------| -------------| -------------| 
 1	| Equipo de escritorio (PC)	|Ubuntu 16.04	|Intel Core I7-9750H CPU 2.60Hz	| 16 GiB memory	| 500 GB SSD|25 Mb in broadband| 	
 
-*4.	Running load tests*
+**4.	Running load tests**
 
 Execution is determined with the test environment configuration and execution of designed test scenarios. The selected tool returns a series of results in .csv files, which are consolidated in graphs to obtain the results and carry out the respective analysis.
 
-*5.	Analysis of results*
+**5.	Analysis of results**
 
 Based on the results thrown in files .csv and the graphs obtained in the execution, is possible to establish the system capacities associated with the load received from users, the concurrence in certain time and the behavior of the servers with the concurrence of users.
 
@@ -73,7 +75,7 @@ No.	| Server	| Region	| OS |
 
 The tests execution lasted 19 minutes and 17 seconds, where additional test scenarios are executed in parallel, with the objective to simulate the behavior of concurrent users with the platform. Running the load tests using the selected automation tool, the following results will be used at the functionality and server level
 
-*1.	Requests Results*
+**1.	Requests Results**
 
 No.	| Functionality	| % Errors	| %Success | Response Time Success (ms)
 ----------- | ------------- | -------------| -------------| -------------|
@@ -87,13 +89,13 @@ The parallel execution of the different functionalities causes a higher latency,
 The load received by the servers is due to a representation of the functionalities used by users in scenarios close to reality, as more requests are sent, response times increase over time.
 inflection for each functionality, in the current tests a maximum amount of 522 is obtained
 
-a.	Upload File Samples
+	a.	Upload File Samples
 
 <img src="images/LoadTestResponseOverTimeUploadFile.PNG" >
 
 Sample file upload functionality consumes large amount of disk space due to simultaneous face of files sent in test. Http requests from client to server require longer execution time due to file parallel upload, consuming more network resources and connection times by the server. When the maximum capacity calculated on the server is exceeded, the responses with errors returned by the application server are initiated.
 
-b.	Search for dates with all fields
+	b.	Search for dates with all fields
 
 <img src="images/LoadTestResponseOverTimeSearchAllFields.PNG">
 
@@ -102,13 +104,13 @@ Search functionality represents querying user-loaded sample files, which implies
 The search algorithms for big data functions run faster with large files, 
 approximately 300MB minimum, given that HDFS and Map Reduce is designed to handle and execute algorithms with a large volume of information.
 
-c.	Search for dates with some fields
+	c.	Search for dates with some fields
 
 <img src="images/LoadTestResponseOverTimeSomeFields.PNG" >
 
 In the case of filters on search functionality, the behavior obtained is as expected, As the number of requests sent to the server increases, response time increases too. Is recommended to use as many filters as possible that give you the improvement of obtaining data in each file stored by the user.
 
-*2.	Server Results [MONGO DB, HDFS, XREPO] *
+**2.	Server Results [MONGO DB, HDFS, XREPO]**
 
 Following graphs are related to the behavior of the different servers:
 

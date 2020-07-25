@@ -1,6 +1,6 @@
 # Preconditions
 
-## Acces to App
+## Access to App
 To be able to connect to the application either through the gui or the api rest it is necessary to do it through to URL.
 
 [http://xrepo.westus2.cloudapp.azure.com:8080](http://xrepo.westus2.cloudapp.azure.com:8080)
@@ -13,7 +13,7 @@ The following image shows the information you need to create:
 
 <img src="images/browser_entities_config.png" width="30%" height="30%">
 
-To this end, please access to the XRepo landing page by typing this url in your browser: http://172.24.100.107:8080/
+To this end, please access to the XRepo landing page by typing this url in your browser: http://xrepo.westus2.cloudapp.azure.com:8080
 Click on the login option and type the credentials provided by the administrators of the system.
 
 Below, we explain the meaning of each concept and provide examples of instantiation.
@@ -43,9 +43,8 @@ The Samples File is a CSV file delimited by comma `,`. Each record in the file h
 
 Field | Format | Description
 ----------- | ------------- | -------------
-sampling_id | string | Sampling id [(See number 1 in sampling definition)](#sampling)<br> **Example:** 5cda0162e8965c3573158e52
+ID | string | Sampling id [(See number 1 in sampling definition)](#sampling). It is the first field into file.<br> **Example:** 5cda0162e8965c3573158e52
 date_time | date | Used to find samples that were measure between a period of time<br>**Format:** yyyy-MM-dd'T'HH:mm:ss.SSS<br> **Example:** 2019-04-02T11:06:02.324
-timestamp | decimal | Moment in time based on the Target System's clock or sensors clock, provide a logical order for the samples<br>**Format:** EpochSeconds.NanoSeconds(9)<br>**Example:** 1554203162.324520800
 sensor_id | string | sensor's id in the respective sampling definition [(See number 2 in sampling definition)](#sampling)<br>**Example:** accelerometer_1
 measure_variable* | string | Name of a variable scanned by the Sensor<br>**Example:** acceleration_x
 variable_value* | decimal | Value for the scanned variable <br>**Example:** 0.000160
@@ -61,7 +60,7 @@ The following instructions are a graphical way to explain what REST services nee
 To be able to call any REST service you need to have an authentication token. This token will allow you to call any service as if you were interacting with the application via web browser. 
 
 To get an authentication token, you need to type the following url in your browser:
-http://172.24.100.107:8080/
+http://xrepo.westus2.cloudapp.azure.com:8080/
 
 Once you are in the landing page of XRepo, please open the Firefox Web Developer Tools by pressing F12. Go to the Network tab as shown in the next screenshot.
 
@@ -74,7 +73,7 @@ Click on the login option and type the credentials provided by the administrator
 When you press the login button, a POST request is sent to the system authentication endpoint with the following information:
 
 ```javascript
-URL: http://172.24.100.109/api/authenticate
+URL: http://xrepo.westus2.cloudapp.azure.com:8080/api/authenticate
 Method: POST
 Body: {"username":"<LOGIN>","password":"<PASSWORD>"}
 ```
@@ -112,7 +111,7 @@ Once you have created this information, check the **samplingId** and **sensorInt
 Below, we indicate the url, type of method and body that you need to build to consume the "create sample" endpoint.
 
 ```
-URL: http://172.24.100.109/api/samples
+URL: http://xrepo.westus2.cloudapp.azure.com:8080/api/samples
 Method: POST
 Body: {
   "samplingId": "string",

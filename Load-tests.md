@@ -141,9 +141,29 @@ The XRepo application server represents a blocking element on the proposed archi
 The initial value of 86.97% of the reads and writes to disk I / O, represent an outlier during the execution of the tests, associated with file accessibility by the operating system, specifically the VFS (Virtual File System) within the NFS communication architecture (Network File System). Initially the call to the call configuration is made by the VFS layer registered in DISCO. getting NFS pointers and NFS mount point locations for doing the respective binding of the files. This is done at the beginning of the operation, so that later the readings to DISC I / O are 0.
 
 
-## Results Files
+## RESULTS FILES 
 
+The next files contain the data after the tests had running:
 
+No.	| File	| Description | 
+----------- | ------------- | -------------|
+1. | [UploadFieSamples.csv](files/test_results/UploadFieSamples.csv) | Upload File Samples |
+2. | [SearchAllFields.csv](files/test_results/SearchAllFields.csv) | Search All Fields |
+3. | [SearchSomeFields.csv](files/test_results/SearchSomeFields.csv) | Search Some Fields |
+4. | [Performance_ServerHDFS.csv](files/test_results/Performance_ServerHDFS.csv) | Performance for HDFS Server |
+5. | [Performance_ServerMongo.csv](files/test_results/Performance_ServerMongo.csv) | Performance for MONGO DB Server |
+6. | [Performance_ServerXREPO.csv](files/test_results/Performance_ServerXREPO.csv) | Performance for Xrepo Server |
+7. | [LoginSearchAllFields.csv](files/test_results/LoginSearchAllFields.csv) | Login for Search All Fields |
+8. | [LoginSearchSomeFields.csv](files/test_results/LoginSearchSomeFields.csv) | Login for Search Some Fields |
+9. | [LoginUploadFile.csv](files/test_results/LoginUploadFile.csv) | Login for Upload File |
+
+Reports by jmeter are below:
+
+No.	| Functionality	| 
+----------- | ------------- |
+1. | <a href="files/test_results/htmlUploadFile/index.html" target="_blank" > Upload File Samples </a> |
+2. | <a href="files/test_results/htmlSearchAllFields/index.html" target="_blank" > Search All Fields </a> |
+3. | <a href="files/test_results/htmlSearchSomeFields/index.html" target="_blank" > Search Some Fields </a> |
 
 ## CONCLUSIONS
 

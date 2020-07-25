@@ -32,7 +32,7 @@ The test scenarios focus on two critical functionalities of the XRepo platform:
 	
 Based on the two critical features selected, is established the quantity of possible concurrent users with the support of platform end user, associated with the frequency of use of each functionality. 
 
-These scenarios were included in the jmeter tool, It was generate a jmeter plan, this jmeter plan it can download in  [Jmeter Plan](files/jmeterPlan.jmx)
+These scenarios were included in the jmeter tool, It was generate a jmeter plan, this jmeter plan it can download in [[Jmeter Plan](files/jmeterPlan.jmx)]
 
 **3.	Test environment preparation**
 

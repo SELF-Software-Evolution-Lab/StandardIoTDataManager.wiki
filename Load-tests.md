@@ -89,7 +89,7 @@ inflection for each functionality, in the current tests a maximum amount of 522 
 
 a.	Upload File Samples
 
-<img src="images/LoadTestResponseOverTimeUploadFile.PNG" width="60%" height="60%">
+<img src="images/LoadTestResponseOverTimeUploadFile.PNG" >
 
 Sample file upload functionality consumes large amount of disk space due to simultaneous face of files sent in test. Http requests from client to server require longer execution time due to file parallel upload, consuming more network resources and connection times by the server. When the maximum capacity calculated on the server is exceeded, the responses with errors returned by the application server are initiated.
 
@@ -114,9 +114,9 @@ Following graphs are related to the behavior of the different servers:
 
 No.	| Server	| CPU % Used 	|Memory % Average  Used |Disk I/O % Average  Used|
 ----------- | ------------- | -------------| -------------| -------------|
-1	|xrhdfsserver1.westus2.cloudapp.azure.com [HDFS] | Average: 10.104% Max: 81.772% Min: 0% | Average: 16.964% Max: 17.623% Min: 14.78% | Average: 0.263% Max: 82.4% Min: 0% |
-2	|xrmongoserver1.westus2.cloudapp.azure.com [MONGO]	|Average: 5.321% Max: 31.658% Min: 0%	|Average: 8.161% Max: 8.574% Min:7.423%	|Average: 0.072% Max: 14.44% Min: 0%|
-3.	|xrepo.westus2.cloudapp.azure.com:8080 [XREPO]	|Average: 60.508% Max: 100% Min: 0%	|Average: 31.340% Max: 35.574% Min: 16.561%	|Average: 0.150% Max: 86.97% Min: 0%|
+1	|xrhdfsserver1.westus2. cloudapp.azure.com [HDFS] | Average: 10.104% Max: 81.772% Min: 0% | Average: 16.964% Max: 17.623% Min: 14.78% | Average: 0.263% Max: 82.4% Min: 0% |
+2	|xrmongoserver1.westus2. cloudapp.azure.com [MONGO]	|Average: 5.321% Max: 31.658% Min: 0%	|Average: 8.161% Max: 8.574% Min:7.423%	|Average: 0.072% Max: 14.44% Min: 0%|
+3.	|xrepo.westus2. cloudapp.azure.com:8080 [XREPO]	|Average: 60.508% Max: 100% Min: 0%	|Average: 31.340% Max: 35.574% Min: 16.561%	|Average: 0.150% Max: 86.97% Min: 0%|
 
 <img src="images/LoadTestHdfsServer.png" >
 

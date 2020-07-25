@@ -118,7 +118,7 @@ No.	| Server	| CPU % Used 	|Memory % Average  Used |Disk I/O % Average  Used|
 ----------- | ------------- | -------------| -------------| -------------|
 1	|xrhdfsserver1.westus2. cloudapp.azure.com [HDFS] | Average: 10.104% Max: 81.772% Min: 0% | Average: 16.964% Max: 17.623% Min: 14.78% | Average: 0.263% Max: 82.4% Min: 0% |
 2	|xrmongoserver1.westus2. cloudapp.azure.com [MONGO]	|Average: 5.321% Max: 31.658% Min: 0%	|Average: 8.161% Max: 8.574% Min:7.423%	|Average: 0.072% Max: 14.44% Min: 0%|
-3.	|xrepo.westus2. cloudapp.azure.com:8080 [XREPO]	|Average: 60.508% Max: 100% Min: 0%	|Average: 31.340% Max: 35.574% Min: 16.561%	|Average: 0.150% Max: 86.97% Min: 0%|
+3	|xrepo.westus2. cloudapp.azure.com:8080 [XREPO]	|Average: 60.508% Max: 100% Min: 0%	|Average: 31.340% Max: 35.574% Min: 16.561%	|Average: 0.150% Max: 86.97% Min: 0%|
 
 <img src="images/LoadTestHdfsServer.png" >
 
@@ -147,23 +147,23 @@ The next files contain the data after the tests had running:
 
 No.	| File	| Description | 
 ----------- | ------------- | -------------|
-1. | [UploadFieSamples.csv](files/test_results/UploadFieSamples.csv) | Upload File Samples |
-2. | [SearchAllFields.csv](files/test_results/SearchAllFields.csv) | Search All Fields |
-3. | [SearchSomeFields.csv](files/test_results/SearchSomeFields.csv) | Search Some Fields |
-4. | [Performance_ServerHDFS.csv](files/test_results/Performance_ServerHDFS.csv) | Performance for HDFS Server |
-5. | [Performance_ServerMongo.csv](files/test_results/Performance_ServerMongo.csv) | Performance for MONGO DB Server |
-6. | [Performance_ServerXREPO.csv](files/test_results/Performance_ServerXREPO.csv) | Performance for Xrepo Server |
-7. | [LoginSearchAllFields.csv](files/test_results/LoginSearchAllFields.csv) | Login for Search All Fields |
-8. | [LoginSearchSomeFields.csv](files/test_results/LoginSearchSomeFields.csv) | Login for Search Some Fields |
-9. | [LoginUploadFile.csv](files/test_results/LoginUploadFile.csv) | Login for Upload File |
+1 | [UploadFieSamples.csv](files/test_results/UploadFieSamples.csv) | Upload File Samples |
+2 | [SearchAllFields.csv](files/test_results/SearchAllFields.csv) | Search All Fields |
+3 | [SearchSomeFields.csv](files/test_results/SearchSomeFields.csv) | Search Some Fields |
+4 | [Performance_ServerHDFS.csv](files/test_results/Performance_ServerHDFS.csv) | Performance for HDFS Server |
+5 | [Performance_ServerMongo.csv](files/test_results/Performance_ServerMongo.csv) | Performance for MONGO DB Server |
+6 | [Performance_ServerXREPO.csv](files/test_results/Performance_ServerXREPO.csv) | Performance for Xrepo Server |
+7 | [LoginSearchAllFields.csv](files/test_results/LoginSearchAllFields.csv) | Login for Search All Fields |
+8 | [LoginSearchSomeFields.csv](files/test_results/LoginSearchSomeFields.csv) | Login for Search Some Fields |
+9 | [LoginUploadFile.csv](files/test_results/LoginUploadFile.csv) | Login for Upload File |
 
 Reports by jmeter are below:
 
 No.	| Functionality	| 
 ----------- | ------------- |
-1. | <a href="files/test_results/htmlUploadFile/index.html" target="_blank" > Upload File Samples </a> |
-2. | <a href="files/test_results/htmlSearchAllFields/index.html" target="_blank" > Search All Fields </a> |
-3. | <a href="files/test_results/htmlSearchSomeFields/index.html" target="_blank" > Search Some Fields </a> |
+1 | <a href="files/test_results/htmlUploadFile/index.html" target="_blank" > Upload File Samples </a> |
+2 | <a href="files/test_results/htmlSearchAllFields/index.html" target="_blank" > Search All Fields </a> |
+3 | <a href="files/test_results/htmlSearchSomeFields/index.html" target="_blank" > Search Some Fields </a> |
 
 ## CONCLUSIONS
 

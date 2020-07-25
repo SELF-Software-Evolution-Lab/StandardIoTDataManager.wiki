@@ -38,9 +38,9 @@ a. Servers : The servers are in the azure cloud
 
 No.	| Server	| Region	| OS	| Type Service	| Type Machine	| CPU	| Memory	| Disk
 ----------- | ------------- | -------------| -------------| -------------| -------------| -------------| -------------| -------------|
-1	| xrhdfsserver1.westus2.cloudapp.azure.com	| West US 2	| Ubuntu 18.04 LTS	| Virtual Machine	| Standard D3 v2	| 4 VCPUS	| 14 GiB memory	| 30 GiB Standard SSD [OS Disk] 128 GiB Standard SSD [Data disks]|
-2	| xrmongoserver1.westus2.cloudapp.azure.com	| West US 2	| Ubuntu 18.04 LTS	| Virtual Machine	| Standard D2 v2 	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk] 128 GiB Standard SSD [Data disks]|
-3	| xrepoapp.azurewebsites.net	| Central US	| Ubuntu 18.04 LTS	| App Services	| Standard D2 v2	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk]|
+1	| xrhdfsserver1.westus2. cloudapp.azure.com	| West US 2	| Ubuntu 18.04 LTS	| Virtual Machine	| Standard D3 v2	| 4 VCPUS	| 14 GiB memory	| 30 GiB Standard SSD [OS Disk] 128 GiB Standard SSD [Data disks]|
+2	| xrmongoserver1.westus2. cloudapp.azure.com	| West US 2	| Ubuntu 18.04 LTS	| Virtual Machine	| Standard D2 v2 	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk] 128 GiB Standard SSD [Data disks]|
+3	| xrepoapp.azurewebsites. net	| Central US	| Ubuntu 18.04 LTS	| App Services	| Standard D2 v2	| 2 VCPUS	| 7 GiB memory	| 30 GiB Standard SSD [OS Disk]|
 
 b. PC desktop : PC for the tests run
 

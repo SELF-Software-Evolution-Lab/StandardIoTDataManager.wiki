@@ -32,6 +32,7 @@ After starting the servers you must verify that the application is at started by
 If you can't see the home screen, wait 2 minutes and press F5 again to update. This server can take a little longer than the other servers.<br>
 Additionally, login must be started to know if there is communication with the database server, the site administrator gives the credentials.
 
+<img src="images/init_loginXrepo.PNG" >
 
 ## STOP XREPO PLATFORM 
 

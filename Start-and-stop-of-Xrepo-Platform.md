@@ -12,11 +12,7 @@ To start the Xrepo platform, is necessary to the following steps must be perform
 	a.	Application Server (xrepoapp)
 	b.	HDFS Server (xrhdfsserver1).
 	c.	Data Base server (xrmongoserver1).
-
-	a.	Start the Database server (xrmongoserver1)
-	b.	Start the HDFS server (xrhdfsserver1).
-	c.	Start the Application server (xrepoapp).
-
+	
 To start each server you can click on the three points at the end of each row for each server, this displays a drop-down menu with various options, select the option to start.
 
 <img src="images/init_machineStart.PNG" >

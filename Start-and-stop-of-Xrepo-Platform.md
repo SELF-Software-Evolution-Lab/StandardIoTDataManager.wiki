@@ -9,9 +9,9 @@ To start the Xrepo platform, is necessary to the following steps must be perform
 2. Search for the Virtual Machines service and enter.
 3. Start servers:
 
-	a.	Upload of samples files (Upload samples) – 500 concurrent users. 
-	b.	Samples Search (Search samples) with all fields filtered – 200 concurrent users. 
-	c.	Samples Search (Search samples) with some fields filtered – 300 concurrent users. 
+	a. Start the Database server (xrmongoserver1).
+	b. Start the HDFS server (xrhdfsserver1).
+	c. Start the Application server (xrepoapp)
 
 To start each server you can click on the three points at the end of each row for each server, this displays a drop-down menu with various options, select the option to start.
 

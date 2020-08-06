@@ -6,7 +6,7 @@ To start the Xrepo platform, is necessary to the following steps must be perform
 
 <img src="images/init_login.PNG" >
 
-2. Search for the Virtual Machines service and enter.
+2. Search for the Virtual Machines service and enter. <br>
 Start servers.
 
 	a	Application Server (xrepoapp)

@@ -9,9 +9,9 @@ To start the Xrepo platform, is necessary to the following steps must be perform
 2. Search for the Virtual Machines service and enter.
 3. Start servers:
 
-	a. Start the Database server (xrmongoserver1).
-	b. Start the HDFS server (xrhdfsserver1).
-	c. Start the Application server (xrepoapp)
+	a.	Start the Database server (xrmongoserver1).
+	b.	Start the HDFS server (xrhdfsserver1).
+	c.	Start the Application server (xrepoapp).	
 
 To start each server you can click on the three points at the end of each row for each server, this displays a drop-down menu with various options, select the option to start.
 

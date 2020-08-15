@@ -1,1 +1,1 @@
-Welcome to the xrepo wiki!
+Welcome to the XRepo wiki!

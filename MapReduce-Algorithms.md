@@ -1,0 +1,19 @@
+Once samples are uploaded to XRepo and a [[Laboratory|Laboratory functionality]] is created, subsets may be generated for said laboratory through MapReduce algorithms. These subsets can later be ((shared)) to other users. Any given subset can be classified as TRAINING or as VALIDATION, depending on the purpose it will serve. Please note that one laboratory can only contain one TRAINING and one VALIDATION set.
+
+# Writing a MapReduce algorithm
+
+To write a MapReduce algorithm, select the *Algorithms* option under the *Entities* menu. This will display all existing algorithms, and give the ability to run them. Select the **Create new Algorithm** option.
+
+((imagen))
+
+On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]]. A basic example of some algorithms can be found ((here)).
+
+((imagen))
+
+After that, you must indicate whether this algorithm will create a TRAINING or VALIDATION subset.
+
+Once you select the **Save** option, the algorithm will be created.
+
+# Executing a MapReduce algorithm
+
+# Exploring the resulting subsets

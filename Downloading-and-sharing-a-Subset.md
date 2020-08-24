@@ -1,7 +1,7 @@
 Once a subset is created, it can be downloaded and shared by going to the *Laboratory* page in the *Entities* menu. Here, select the laboratory to which the algorithm was associated and click on the **Edit** button.
 
-<img src="images/menuEntitiesLaboratory.png" height="300">
-<img src="images/editLaboratory.png" height="300">
+<img src="images/menuEntitiesLaboratory.png" height="280">
+<img src="images/editLaboratory.png" height="280">
 
 Here, change the **Share Valid Thru** (1) to the date where the download and share link will expire. If this date has passed, downloading and sharing will not be available.
 
@@ -18,4 +18,4 @@ Note: make sure to *include* the # symbol from the XRepo URL.
 
 This full URL can be shared to other users of XRepo. Once you or another user clicks the link, a download page will appear; click each of the shown links to download the files in the laboratory subset.
 
-<img src="images/downloadLaboratory.png" width="450">
+<img src="images/downloadLaboratory.png" width="500">

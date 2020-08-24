@@ -1,7 +1,7 @@
 Once a subset is created, it can be downloaded and shared by going to the *Laboratory* page in the *Entities* menu. Here, select the laboratory to which the algorithm was associated and click on the **Edit** button.
 
-<img src="images/menuEntitiesLaboratory.png" height="320">
-<img src="images/editLaboratory.png" height="320">
+<img src="images/menuEntitiesLaboratory.png" height="300">
+<img src="images/editLaboratory.png" height="300">
 
 Here, change the **Share Valid Thru** (1) to the date where the download and share link will expire. If this date has passed, downloading and sharing will not be available.
 

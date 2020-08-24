@@ -4,8 +4,8 @@ Once samples are uploaded to XRepo and a [[Laboratory|Laboratory functionality]]
 
 To write a MapReduce algorithm, select the *Algorithms* option under the *Entities* menu. This will display all existing algorithms, and give the ability to run them. Select the **Create new Algorithm** option.
 
-<img src="images/menuEntitiesAlgorithm.png" height="320">  
-<img src="images/createAlgorithm.png" height="320">
+<img src="images/menuEntitiesAlgorithm.png" height="290">  
+<img src="images/createAlgorithm.png" height="290">
 
 On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]].
 
@@ -53,8 +53,8 @@ An existing algorithm can be run from the *Algorithms* page by clicking on the *
 
 It's possible to observe the progress of execution by going to the *Batch Tasks* option under the *Entities* menu. This page will also show if any errors are encountered during execution.
 
-<img src="images/menuEntitiesBatch.png" height="320">
-<img src="images/batchAlgorithm.png" height="320">
+<img src="images/menuEntitiesBatch.png" height="290">
+<img src="images/batchAlgorithm.png" height="290">
 
 Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 

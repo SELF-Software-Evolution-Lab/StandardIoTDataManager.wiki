@@ -14,6 +14,8 @@ To obtain the full share url, simply copy the laboratory's **Share Url** (2) and
 *Full URL, after appending =*  
 xrepo.westus2.cloudapp.azure.com:8080/#**/laboratory/5ed18899ae24a36a1f964bd7/share**
 
+Note: make sure to *include* the # symbol from the XRepo URL.
+
 This full URL can be shared to other users of XRepo. Once you or another user clicks the link, a download page will appear; click each of the shown links to download the files in the laboratory subset.
 
 <img src="images/downloadLaboratory.png" width="450">

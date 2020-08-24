@@ -58,4 +58,4 @@ It's possible to observe the progress of execution by going to the *Batch Tasks*
 
 Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 
-<img src="images/urlAlgorithm.png" width="450">
+<img src="images/urlAlgorithm.png" width="550">

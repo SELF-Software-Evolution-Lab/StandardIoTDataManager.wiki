@@ -55,6 +55,8 @@ An existing algorithm can be run from the *Algorithms* page by clicking on the *
 It's possible to observe the progress of execution by going to the *Batch Tasks* option under the *Entities* menu. This page will also show if any errors are encountered during execution.
 
 <img src="images/menuEntitiesBatch.png" width="200">
+<br>
+<img src="images/batchAlgorithm.png" width="450">
 
 Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 

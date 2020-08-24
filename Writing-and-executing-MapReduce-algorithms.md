@@ -4,7 +4,7 @@ Once samples are uploaded to XRepo and a [[Laboratory|Laboratory functionality]]
 
 To write a MapReduce algorithm, select the *Algorithms* option under the *Entities* menu. This will display all existing algorithms, and give the ability to run them. Select the **Create new Algorithm** option.
 
-[[images/menuEntitiesAlgorithm.png]]
+![](menuEntitiesAlgorithm.png)
 
 [[images/createAlgorithm.png]]
 

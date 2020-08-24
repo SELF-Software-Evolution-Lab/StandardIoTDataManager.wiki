@@ -60,6 +60,6 @@ Once an algorithm executes correctly, the user can verify the resulting subset. 
 
 <img src="images/urlAlgorithm.png" width="450">
 
-## Executing a MapReduce algorithm
+## Downloading and sharing a Subset
 
-FALTAAAAAAA!
+Once a subset

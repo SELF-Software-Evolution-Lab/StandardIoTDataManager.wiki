@@ -4,13 +4,27 @@ Once samples are uploaded to XRepo and a [[Laboratory|Laboratory functionality]]
 
 To write a MapReduce algorithm, select the *Algorithms* option under the *Entities* menu. This will display all existing algorithms, and give the ability to run them. Select the **Create new Algorithm** option.
 
-[[images/domainModel.png]]
+[[images/menuEntitiesAlgorithm.png]]
 
-On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]]. A basic example of some algorithms can be found ((here)).
+On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]].
 
-((imagen))
+A basic example of some algorithms can be found ((here)):
 
-After that, you must indicate whether this algorithm will create a TRAINING or VALIDATION subset.
+### Map algorithm
+```
+#!/usr/bin/env python3.6
+
+import sys
+import random
+
+for line in sys.stdin:
+    line = line.strip()
+    rnumber = random.randint(0, 100)
+    print(f'{line}\t{rnumber}')
+```
+### Reduce algorithm
+
+After that, you must indicate whether this algorithm will create a TRAINING or VALIDATION subset, and specify an associated Laboratory from which the sampling will be queried.
 
 Once you select the **Save** option, the algorithm will be created.
 

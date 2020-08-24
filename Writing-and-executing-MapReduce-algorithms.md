@@ -50,15 +50,15 @@ Once you select the **Save** option, the algorithm will be created.
 
 An existing algorithm can be run from the *Algorithms* page by clicking on the **Run** button. Running an algorithm of the TRAINING or VALIDATION kind to create a laboratory subset will overwrite any pre-existing subset of the same kind.
 
-[[images/runAlgorithm.png]]
+<img src="images/runAlgorithm.png" width="450">
 
 It's possible to observe the progress of execution by going to the *Batch Tasks* option under the *Entities* menu. This page will also show if any errors are encountered during execution.
 
-[[images/menuEntitiesBatch.png]]
+<img src="images/menuEntitiesBatch.png" width="200">
 
 Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 
-[[images/urlAlgorithm.png]]
+<img src="images/urlAlgorithm.png" width="450">
 
 ## Executing a MapReduce algorithm
 

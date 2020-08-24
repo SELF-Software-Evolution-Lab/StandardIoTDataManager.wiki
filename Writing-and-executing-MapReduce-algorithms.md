@@ -6,9 +6,11 @@ To write a MapReduce algorithm, select the *Algorithms* option under the *Entiti
 
 [[images/menuEntitiesAlgorithm.png]]
 
+[[images/createAlgorithm.png]]
+
 On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]].
 
-A basic example of some algorithms can be found ((here)):
+A basic example of some algorithms can be found here. Here, 70% of a sample is assigned to the current subset.
 
 ### Map algorithm
 ```
@@ -23,6 +25,22 @@ for line in sys.stdin:
     print(f'{line}\t{rnumber}')
 ```
 ### Reduce algorithm
+```
+#!/usr/bin/env python3.6
+
+from operator import itemgetter
+import sys
+import random
+
+#selects random data from the dataset
+cutoff = 70
+
+for line in sys.stdin:
+    line = line.strip()
+    data, rnumber= line.split('\t', 1)
+    if int(rnumber) < cutoff:
+        print(data)
+```
 
 After that, you must indicate whether this algorithm will create a TRAINING or VALIDATION subset, and specify an associated Laboratory from which the sampling will be queried.
 
@@ -32,14 +50,12 @@ Once you select the **Save** option, the algorithm will be created.
 
 An existing algorithm can be run from the *Algorithms* page by clicking on the **Run** button. Running an algorithm of the TRAINING or VALIDATION kind to create a laboratory subset will overwrite any pre-existing subset of the same kind.
 
-((imagen))
+[[images/runAlgorithm.png]]
 
 It's possible to observe the progress of execution by going to the *Batch Tasks* option under the *Entities* menu. This page will also show if any errors are encountered during execution.
 
-Once an algorithm executes correctly, the user can verify the resulting subset before sharing it. To do this, click the **View** button.
+[[images/menuEntitiesBatch.png]]
 
-((Image))
+Once an algorithm executes correctly, the user can verify the resulting subset before sharing it. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. To download the result from the algorithm execution, simply copy the *Download URL* and append it to the current URL:
 
-To download the result from the algorithm execution, simply copy the *Download URL* and append it to the current URL:
-
-((Image))
+[[images/urlAlgorithm.png]]

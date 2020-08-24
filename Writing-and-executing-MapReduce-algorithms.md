@@ -56,6 +56,10 @@ It's possible to observe the progress of execution by going to the *Batch Tasks*
 
 [[images/menuEntitiesBatch.png]]
 
-Once an algorithm executes correctly, the user can verify the resulting subset before sharing it. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. To download the result from the algorithm execution, simply copy the *Download URL* and append it to the current URL:
+Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 
 [[images/urlAlgorithm.png]]
+
+## Executing a MapReduce algorithm
+
+FALTAAAAAAA!

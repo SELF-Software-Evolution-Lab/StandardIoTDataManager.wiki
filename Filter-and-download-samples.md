@@ -26,7 +26,7 @@ XRepo can also filter samplings depending on their *Failure mode tag*, the *phys
 
 Once all the desired filter items have been defined, the next step in the filtering operation consists in clicking the **Search** button. To then follow the progress of this search either click on the **report progress** link, or click on the **Download Search Reports**. The former will show the progress of this specific search, while the latter will show the progress of all current and past searches.
 
-<img src="images/searchButton.png" width="450">
+<img src="images/searchButton.png" width="150">
 <br>
 <img src="images/searchProgress.png" width="500">
 
@@ -36,4 +36,15 @@ Once a search has been completed, click on **Download Search Reports** and then 
 
 <img src="images/searchDownload.png" width="450">
 <br>
-<img src="images/searchLinks.png" width="500">
+<img src="images/searchLinks.png" width="600">
+
+Once the download URL has been identified, it must be appended to the XRepo URL in order to obtain a new link.
+
+*Search URL =* **api/batch-tasks/search-reports/hdfsfile/5f0239dd990c2451d75a32c4_1594648939907.csv/20-07-13/14-10-04-116000000**
+
+*Full URL, after appending =*  
+xrepo.westus2.cloudapp.azure.com:8080**/api/batch-tasks/search-reports/hdfsfile/5f0239dd990c2451d75a32c4_1594648939907.csv/20-07-13/14-10-04-116000000**
+
+Note: make sure to *not include* the # symbol from the XRepo URL.
+
+Later, this new link can be written on the URL of any web browser to download the files.

@@ -4,8 +4,8 @@ Once samples are uploaded to XRepo and a [[Laboratory|Laboratory functionality]]
 
 To write a MapReduce algorithm, select the *Algorithms* option under the *Entities* menu. This will display all existing algorithms, and give the ability to run them. Select the **Create new Algorithm** option.
 
-<img src="images/menuEntitiesAlgorithm.png" height="350">  
-<img src="images/createAlgorithm.png" height="350">
+<img src="images/menuEntitiesAlgorithm.png" height="320">  
+<img src="images/createAlgorithm.png" height="320">
 
 On this new screen, first give an identifying name and (optionally) a description to the new algorithm. Then write the python code for the Map and Reduce operations following the guidelines shown [[here|Map Reduce algorithm execution]] and [[here|Map Reduce with Python]].
 
@@ -53,8 +53,8 @@ An existing algorithm can be run from the *Algorithms* page by clicking on the *
 
 It's possible to observe the progress of execution by going to the *Batch Tasks* option under the *Entities* menu. This page will also show if any errors are encountered during execution.
 
-<img src="images/menuEntitiesBatch.png" height="350">
-<img src="images/batchAlgorithm.png" height="350">
+<img src="images/menuEntitiesBatch.png" height="320">
+<img src="images/batchAlgorithm.png" height="320">
 
 Once an algorithm executes correctly, the user can verify the resulting subset. To do this, go to the *Sub Set* option under *Entities*, and click the **View** button next to the created subset. This page shows the file locations in the XRepo file system.
 
@@ -62,4 +62,22 @@ Once an algorithm executes correctly, the user can verify the resulting subset. 
 
 ## Downloading and sharing a Subset
 
-Once a subset
+Once a subset is created, it can be downloaded and shared by going to the *Laboratory* page in the *Entities* menu. Here, select the laboratory to which the algorithm was associated and click on the **Edit** button.
+
+<img src="images/menuEntitiesLaboratory.png" height="320">
+<img src="images/editLaboratory.png" height="320">
+
+Here, change the **Share Valid Thru** (1) to the date where the download and share link will expire. If this date has passed, downloading and sharing will not be available.
+
+<img src="images/shareLaboratory.png" width="450">
+
+To obtain the full share url, simply copy the laboratory's **Share Url** (2) and append it to the XRepo URL as follows:
+
+```
+Share Url = /laboratory/5ed18899ae24a36a1f964bd7/share
+Full URL, after appending = http://xrepo.westus2.cloudapp.azure.com:8080/#/laboratory/5ed18899ae24a36a1f964bd7/share
+```
+
+This full URL can be shared to other users of XRepo. Once you or another user clicks the link, a download page will appear; click each of the shown links to download the files in the laboratory subset.
+
+<img src="images/downloadLaboratory.png" width="450">

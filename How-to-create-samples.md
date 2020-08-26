@@ -40,4 +40,5 @@ Represents a snapshot of a sensor from a system on a specific moment in time. Th
 There are many ways in which a sample can be uploaded to XRepo:
 
 [[Create samples via File]] <br>
-[[Create samples via REST]]
+[[Create samples via REST]] <br>
+[[Create samples via API calls|Create samples via API calls with Postman]]

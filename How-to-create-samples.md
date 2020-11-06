@@ -41,4 +41,4 @@ There are many ways in which a sample can be uploaded to XRepo:
 
 [[Create samples via File]] <br>
 [[Create samples via REST]] <br>
-[[Create samples via API calls|Create samples via API calls with Postman]]
+[[Create samples via REST (Postman)|Create samples via API calls with Postman]]

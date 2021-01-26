@@ -2,7 +2,7 @@ Welcome to the XRepo wiki!
 
 ## End User guide
 
-The following pages explain how to use XRepo from the perspective of an end user:
+The following pages explain how to use XRepo as an end user:
 
 1 - [[Create samples|How to create samples]] <!-- Funcion 1 -->  
 2 - [[Filter and download samples]] <!-- by date and other parameters. Funcion 2 -->  
